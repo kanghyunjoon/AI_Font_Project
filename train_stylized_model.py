@@ -61,7 +61,7 @@ params = list(style_encoder.parameters()) + list(generator.parameters())
 optimizer = optim.Adam(params, lr=1e-4)
 criterion = nn.CrossEntropyLoss(ignore_index=0)
 
-# ✅ 학습 루프
+# 루프
 EPOCHS = 20
 
 for epoch in range(EPOCHS):
@@ -101,7 +101,7 @@ for epoch in range(EPOCHS):
         for tokens in tqdm(val_loader, desc=f"[Epoch {epoch+1}] Val"):
             tokens = tokens.to(device)
             #style_vecs = style_encoder(torch.randn_like(tokens.unsqueeze(1).float()))
-            # ✅ 수정된 코드
+           
             batch_size = tokens.size(0)
             dummy_imgs = torch.randn(batch_size, 1, 128, 128).float().to(device)
             style_vecs = style_encoder(dummy_imgs)
