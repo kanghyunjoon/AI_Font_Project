@@ -1,4 +1,4 @@
-### 파이프라인
+### DeepSVG 파이프라인
 
 svg_tokenizer.py 를 통해 png를 토큰으로 변환 후  potrace로 svg생성 -> 결과값train.pkl, val.pkl, test.pkl
 
@@ -16,3 +16,7 @@ generate_stylized_svg.py
 토큰 시퀀스를 SVG로 변환 시도 --> SVG 디코딩 문제 발생 
 
 tokens_to_svg.py
+
+### DMFont 파이프라인
+
+
