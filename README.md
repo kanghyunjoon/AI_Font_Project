@@ -13,5 +13,5 @@ style_vector 추출 완료
 style_vector 기반 토큰 시퀀스 생성
 generate_stylized_svg.py
 
-토큰 시퀀스를 SVG로 변환 시도
+토큰 시퀀스를 SVG로 변환 시도 --> SVG 디코딩 문제 발생 
 tokens_to_svg.py
