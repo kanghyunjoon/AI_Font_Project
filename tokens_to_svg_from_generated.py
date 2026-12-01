@@ -29,6 +29,6 @@ for i, seq in enumerate(sequences):
         with open(os.path.join(output_dir, f"gen_{i:03}.svg"), "w", encoding="utf-8") as f:
             f.write(svg)
     except Exception as e:
-        print(f"⚠️ {i}번 시퀀스 복원 실패: {e}")
+        print(f" {i}번 시퀀스 복원 실패: {e}")
 
-print(f"✅ SVG {len(sequences)}개 복원 완료 → {output_dir}")
+print(f" SVG {len(sequences)}개 복원 완료 → {output_dir}")
