@@ -1,5 +1,4 @@
- 모델 학습 코드
- 다양한 손글씨 스타일에 대해 스타일 벡터를 조건으로 SVG 토큰 시퀀스를 생성할 수 있도록 학습
+
 
 import torch
 import torch.nn as nn
