@@ -31,7 +31,7 @@ discriminator.py-> 폰트 및 문자 조건부 진위 평가
 aux_classifier.py-> 자소 특징 분류
 ↓
 trainer.py-> 학습 루프 시작, 학습 모델 완성
-------
+
 사용자에게 받은 80 글자의 이미지와 학습된 모델을 바탕으로 2350자를 생성.
 ↓
 Potrace를 활용해 PNG를 SVG로 변환
@@ -39,6 +39,6 @@ Potrace를 활용해 PNG를 SVG로 변환
 스타일 유사도 평가
 ↓
 FontForge를 활용해 SVG를 TTF로 변환하여 완성
-------
+
 
 FontData는 학습에 사용된 데이터들의 압축 파일.
