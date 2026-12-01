@@ -1,0 +1,9 @@
+# Install a matching PyTorch/torchvision pair for your platform from pytorch.org first.
+torch>=2.6,<3
+torchvision>=0.21,<1
+numpy>=1.24,<3
+Pillow>=10
+PyYAML>=6
+h5py>=3.8
+tensorboardX>=2.6
+fonttools>=4.40
