@@ -58,4 +58,5 @@ Potrace를 활용해 PNG를 SVG로 변환
 FontForge를 활용해 SVG를 TTF로 변환하여 완성
 
 
+
 FontData는 학습에 사용된 데이터들의 압축 파일.
